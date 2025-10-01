@@ -14,6 +14,13 @@ PRODUCT_AAPT_PREBUILT_DPI := xxhdpi xhdpi hdpi
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
 
+# Density mapping config
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/display/default_television.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/default_television.xml
+
+# Overlays 
+DEVICE_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
+
 # Sensors
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
@@ -21,10 +28,6 @@ PRODUCT_COPY_FILES += \
 # Ramdisk
 PRODUCT_PACKAGES += \
     init.t2q.rc
-
-# Secure Element
-PRODUCT_PACKAGES += \
-    android.hardware.secure_element@1.2.vendor:64
 
 # Soong Namespaces
 PRODUCT_SOONG_NAMESPACES += \
@@ -34,7 +37,6 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     hostapd \
-    libwpa_client \
     wpa_supplicant \
     wpa_supplicant.conf \
     wifi_brcm.rc \
