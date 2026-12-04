@@ -32,26 +32,42 @@ vendor/firmware/bcmdhd_mfg.bin_b1
 vendor/firmware/bcmdhd_mon.bin_b1
 vendor/firmware/bcmdhd_sta.bin_b1
 
-# Camera
-vendor/lib64/libofflinelog.so
-vendor/lib64/libofflinedump.so
-vendor/lib64/libuniplugin.so
-vendor/lib64/hw/camera.qcom.so
-vendor/lib64/libcamxstatscore.so
-vendor/lib64/libcamxfacialfeatures.so
-vendor/lib64/libcamxfdalgo.so
-vendor/lib64/libcamera_nn_stub.so
-vendor/lib64/libbitmlenginev2.so
-vendor/lib64/libthreadutils.so
-vendor/lib64/libos.so
-vendor/lib64/libatccore.so
-vendor/lib64/libsynx.so
-vendor/lib64/libcamxfdengine.so
-vendor/lib64/libcamxifestriping.so
-vendor/lib64/libcamximageformatutils.so
-vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
-vendor/lib64/libchilog.so
-vendor/lib64/hw/com.qti.chi.override.so
+# Camera sensors
+vendor/lib64/camera/com.qti.eeprom.irs2381c_polar.so
+vendor/lib64/camera/com.qti.eeprom.truly_cmb433.so
+vendor/lib64/camera/com.qti.tuned.default.bin
+vendor/lib64/camera/com.samsung.ois.mcu_stm32g.so
+vendor/lib64/camera/com.samsung.sensor.gc02m2_macro.so
+vendor/lib64/camera/com.samsung.sensor.hi1336c.so
+vendor/lib64/camera/com.samsung.sensor.hi1337.so
+vendor/lib64/camera/com.samsung.sensor.hi847.so
+vendor/lib64/camera/com.samsung.sensor.imx258.so
+vendor/lib64/camera/com.samsung.sensor.imx374.so
+vendor/lib64/camera/com.samsung.sensor.imx471.so
+vendor/lib64/camera/com.samsung.sensor.imx555.so
+vendor/lib64/camera/com.samsung.sensor.imx563.so
+vendor/lib64/camera/com.samsung.sensor.imx616.so
+vendor/lib64/camera/com.samsung.sensor.s5k2la.so
+vendor/lib64/camera/com.samsung.sensor.s5k2ld.so
+vendor/lib64/camera/com.samsung.sensor.s5k3j1.so
+vendor/lib64/camera/com.samsung.sensor.s5k3l6.so
+vendor/lib64/camera/com.samsung.sensor.s5k3m5.so
+vendor/lib64/camera/com.samsung.sensor.s5kgh1.so
+vendor/lib64/camera/com.samsung.sensor.s5kgw2.so
+vendor/lib64/camera/com.samsung.sensor.s5khm1.so
+vendor/lib64/camera/com.samsung.sensor.s5khm3.so
+vendor/lib64/camera/com.samsung.sensor.s5kjn1.so
+vendor/lib64/camera/com.samsung.sensor.sc201cs.so
+vendor/lib64/camera/com.samsung.sensormodule.0_sony_imx555.bin
+vendor/lib64/camera/com.samsung.sensormodule.12_sony_imx374.bin
+vendor/lib64/camera/com.samsung.sensormodule.14_lsi_s5kgw2_binning.bin
+vendor/lib64/camera/com.samsung.sensormodule.1_sony_imx374.bin
+vendor/lib64/camera/com.samsung.sensormodule.2_sony_imx563.bin
+vendor/lib64/camera/com.samsung.sensormodule.3_lsi_s5kgw2.bin
+vendor/lib64/camera/com.samsung.tuned.lsi_s5kgw2.bin
+vendor/lib64/camera/com.samsung.tuned.sony_imx374.bin
+vendor/lib64/camera/com.samsung.tuned.sony_imx555.bin
+vendor/lib64/camera/com.samsung.tuned.sony_imx563.bin
 
 # Firmware
 vendor/firmware/cs35l40-bot-dsp1-spk-prot-calib.bin
