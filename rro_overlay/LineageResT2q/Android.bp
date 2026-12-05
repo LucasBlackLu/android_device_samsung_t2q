@@ -7,5 +7,5 @@
 runtime_resource_overlay {
     name: "LineageResT2q",
     certificate: "platform",
-    vendor_specific: true,
+    vendor: true,
 }

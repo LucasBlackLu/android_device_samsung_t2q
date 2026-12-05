@@ -23,4 +23,7 @@
 
     <!-- Color of the UDFPS pressed view -->
     <color name="config_udfpsColor">#00ffffff</color>
+
+    <!-- Radius of the UDFPS enrollment progress bar, in dp -->
+    <integer name="config_udfpsEnrollProgressBar" translatable="false">40</integer>
 </resources>
