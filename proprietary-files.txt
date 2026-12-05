@@ -1,4 +1,4 @@
-# All unpinned blobs below are extracted from t2qzhx-user 15 AP3A.240905.015.A2 G9960ZHUBHYD9 release-keys
+# All unpinned blobs below are extracted from t2qzhx-user (Android 15, AP3A.240905.015.A2, G9960ZHUBHYD9, 2025-04-01) release-keys
 
 vendor/etc/audconf/OPEN/Bluetooth_cal.acdb
 vendor/etc/audconf/OPEN/General_cal.acdb
@@ -102,9 +102,9 @@ vendor/lib64/libsynaFpSensorTestNwd.so;DISABLE_CHECKELF
 # NFC
 vendor/bin/hw/nxp.android.hardware.nfc@1.2-service
 vendor/etc/init/nxp.android.hardware.nfc@1.2-service.rc
+vendor/etc/libnfc-nxp.conf
 vendor/etc/nfc/libnfc-nxp_RF.conf
 vendor/etc/vintf/manifest/nxp.android.hardware.nfc@1.2-service.xml
-vendor/etc/libnfc-nxp.conf
 vendor/lib64/nfc_nci_nxpsn.so
 vendor/lib64/vendor.samsung.hardware.nfc@2.0.so
 
