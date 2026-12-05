@@ -33,11 +33,11 @@ vendor/firmware/bcmdhd_mon.bin_b1
 vendor/firmware/bcmdhd_sta.bin_b1
 
 # Camera 3A
-vendor/lib64/D12QS_libTsAe.so
+vendor/lib64/D12QS_libTsAe.so;DISABLE_CHECKELF
 vendor/lib64/D12QS_libTsAwb.so
-vendor/lib64/N10QS_libTsAeFront.so
+vendor/lib64/N10QS_libTsAeFront.so;DISABLE_CHECKELF
 vendor/lib64/N10QS_libTsAwbFront.so
-vendor/lib64/libTsAf_O1T2Q.so
+vendor/lib64/libTsAf_O1T2Q.so;DISABLE_CHECKELF
 
 # Camera sensors
 vendor/lib64/camera/com.qti.eeprom.irs2381c_polar.so
