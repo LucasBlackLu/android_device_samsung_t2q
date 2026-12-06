@@ -1,2 +1,7 @@
+# IMS bring-up (open-source ImsStack; remove once carrier config is final)
+persist.dbg.volte_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
+persist.dbg.allow_ims_off=1
+
 # WiFi
 wifi.aware.interface=wifi-aware0
