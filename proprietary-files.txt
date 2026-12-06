@@ -151,3 +151,5 @@ vendor/firmware/cs40l25a_f0.bin
 vendor/etc/wifi/indoorchannel.info
 vendor/firmware/nvram.txt_1rh_es43_b1
 vendor/firmware/nvram.txt_CS01_semco_b1
+vendor/firmware/ois_mcu_stm32g_fw.bin
+vendor/lib/camera/com.samsung.ois.mcu_stm32g.so
