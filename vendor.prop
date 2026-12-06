@@ -3,5 +3,10 @@ ro.vendor.fingerprint.type=udfps
 ro.vendor.fingerprint.sensor_location=540|1807|114
 ro.vendor.fingerprint.force_calibrate=true
 
+# IMS bring-up (open-source ImsStack; remove once carrier config is final)
+persist.dbg.volte_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
+persist.dbg.allow_ims_off=1
+
 # WiFi
 wifi.aware.interface=wifi-aware0
