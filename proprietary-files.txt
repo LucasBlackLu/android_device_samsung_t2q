@@ -159,3 +159,5 @@ vendor/lib64/vendor.qti.hardware.secureprocessor.common@1.0-helper.so
 vendor/lib64/vendor.qti.hardware.secureprocessor.common@1.0.so
 vendor/lib64/vendor.qti.hardware.secureprocessor.config@1.0.so
 vendor/lib64/vendor.qti.hardware.secureprocessor.device@1.0.so
+vendor/firmware/ois_mcu_stm32g_fw.bin
+vendor/lib/camera/com.samsung.ois.mcu_stm32g.so
