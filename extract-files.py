@@ -23,6 +23,9 @@ from extract_utils.main import (
 namespace_imports = [
     'device/samsung/sm8350-common',
     'vendor/samsung/sm8350-common',
+    'vendor/qcom/opensource/dataservices',
+    'hardware/samsung',
+    'hardware/qcom-caf/sm8350',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
     'vendor/qcom/opensource/display',
