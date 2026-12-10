@@ -17,6 +17,7 @@ TARGET_BOARD_INFO_FILE := $(DEVICE_PATH)/board-info.txt
 TARGET_SCREEN_DENSITY := 450
 
 # Kernel
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(shell cat $(DEVICE_PATH)/modules.load)
 TARGET_KERNEL_CONFIG := t2q_defconfig
 
 # Properties
