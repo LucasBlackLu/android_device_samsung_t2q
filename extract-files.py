@@ -32,6 +32,8 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+     ('vendor/lib64/nfc_nci_nxpsn.so', 'vendor/lib64/ese_spi_nxp.so'): blob_fixup()
+        .add_needed('libbase_shim.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
