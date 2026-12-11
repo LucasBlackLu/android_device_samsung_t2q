@@ -1,6 +1,6 @@
 runtime_resource_overlay {
-    name: "WifiOverlay",
-    theme: "WifiOverlay",
+    name: "WifiResTargetT2q",
+    theme: "WifiResTargetT2q",
     certificate: "platform",
     product_specific: true
 }

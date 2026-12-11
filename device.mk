@@ -46,7 +46,7 @@ PRODUCT_PACKAGES += \
     wpa_supplicant.conf \
     wifi_brcm.rc \
     wifi_sec.rc \
-    WifiOverlay
+    WifiResTargetT2q
 
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
