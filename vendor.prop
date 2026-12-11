@@ -2,6 +2,7 @@
 ro.vendor.fingerprint.type=udfps
 ro.vendor.fingerprint.sensor_location=540|1807|114
 ro.vendor.fingerprint.max_enrollments=3
+ro.vendor.fingerprint.force_calibrate=true
 
 # IMS bring-up (open-source ImsStack; remove once carrier config is final)
 persist.dbg.volte_avail_ovr=1
