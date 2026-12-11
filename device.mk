@@ -18,8 +18,13 @@ TARGET_SCREEN_WIDTH := 1080
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/display/default_television.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/default_television.xml
 
-# Overlays 
-DEVICE_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
+# Overlays
+PRODUCT_PACKAGES += \
+    FrameworksResT2q \
+    LineageResT2q \
+    SettingsResT2q \
+    SystemUIResT2q
+
 
 # Sensors
 PRODUCT_COPY_FILES += \
