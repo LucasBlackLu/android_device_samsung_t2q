@@ -1,3 +1,8 @@
+# Fingerprint
+ro.vendor.fingerprint.type=udfps
+ro.vendor.fingerprint.sensor_location=540|1807|114
+ro.vendor.fingerprint.max_enrollments=3
+
 # IMS bring-up (open-source ImsStack; remove once carrier config is final)
 persist.dbg.volte_avail_ovr=1
 persist.dbg.wfc_avail_ovr=1
@@ -5,3 +10,11 @@ persist.dbg.allow_ims_off=1
 
 # WiFi
 wifi.aware.interface=wifi-aware0
+
+# NFC
+ro.vendor.nfc.info.antposX=37.8
+ro.vendor.nfc.info.antposY=76.0
+ro.vendor.nfc.info.deviceWidth=75.6
+ro.vendor.nfc.info.deviceHeight=161.5
+ro.vendor.nfc.info.felicaAntposX=531
+ro.vendor.nfc.info.felicaAntposY=254
