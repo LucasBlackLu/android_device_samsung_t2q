@@ -346,7 +346,7 @@ vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 vendor/bin/hw/vendor.samsung.hardware.uwb@1.0-service
 vendor/etc/init/init.vendor.uwb.rc
 vendor/etc/init/vendor.samsung.hardware.uwb@1.0-service.rc
-vendor/etc/vintf/manifest/uwb-service.xml
+vendor/etc/vintf/manifest/vendor.samsung.hardware.uwb@1.0-service.xml
 vendor/firmware/uwb/libsr100t_dev_fw.bin
 vendor/firmware/uwb/libsr100t_prod_fw.bin
 vendor/lib64/uwb_uci.hal.so
