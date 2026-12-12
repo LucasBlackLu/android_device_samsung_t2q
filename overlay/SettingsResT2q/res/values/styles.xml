@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!--
+        The biometrics enrollment pages use the SetupWizard Glif themes. Their
+        window is painted white, which shows up as a white frame when the page
+        closes on a dark theme. Leave the window to the activity behind it.
+    -->
+    <style name="SudThemeGlif_Light">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="SudThemeGlif_DayNight">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="SudThemeGlifExpressive_Light">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="SudThemeGlifExpressive_DayNight">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>
