@@ -1,7 +1,7 @@
 # Fingerprint
 ro.vendor.fingerprint.type=udfps
 ro.vendor.fingerprint.sensor_location=540|1807|114
-ro.vendor.fingerprint.max_enrollments=3
+ro.vendor.fingerprint.max_enrollments=5
 # The QBT2608 sensor is woken by the framework UDFPS touch event; without
 # this the vendor service blocks in BAUTH_OP_CODE_WAIT_INTERRUPT forever.
 ro.vendor.fingerprint.request_touch_event=true
