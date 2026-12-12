@@ -2,7 +2,9 @@
 ro.vendor.fingerprint.type=udfps
 ro.vendor.fingerprint.sensor_location=540|1807|114
 ro.vendor.fingerprint.max_enrollments=3
-ro.vendor.fingerprint.force_calibrate=true
+# The QBT2608 sensor is woken by the framework UDFPS touch event; without
+# this the vendor service blocks in BAUTH_OP_CODE_WAIT_INTERRUPT forever.
+ro.vendor.fingerprint.request_touch_event=true
 
 # IMS bring-up (open-source ImsStack; remove once carrier config is final)
 persist.dbg.volte_avail_ovr=1
