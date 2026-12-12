@@ -5,6 +5,8 @@ ro.vendor.fingerprint.max_enrollments=3
 # The QBT2608 sensor is woken by the framework UDFPS touch event; without
 # this the vendor service blocks in BAUTH_OP_CODE_WAIT_INTERRUPT forever.
 ro.vendor.fingerprint.request_touch_event=true
+# Drive the TSP under-display scan from the HAL (see hardware/samsung)
+ro.vendor.fingerprint.tsp_fod=true
 
 # IMS bring-up (open-source ImsStack; remove once carrier config is final)
 persist.dbg.volte_avail_ovr=1
