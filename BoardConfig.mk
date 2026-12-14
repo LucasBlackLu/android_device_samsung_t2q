@@ -21,6 +21,10 @@ TARGET_ADDITIONAL_GRALLOC_10_USAGE_BITS := 0x2000U | 0x400000000LL
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(shell cat $(DEVICE_PATH)/modules.load)
 TARGET_KERNEL_CONFIG := t2q_defconfig
 
+# Recovery loads the touch controller from its ramdisk before /vendor exists
+RECOVERY_KERNEL_MODULES := $(shell cat $(DEVICE_PATH)/modules.load.recovery)
+BOARD_RECOVERY_KERNEL_MODULES_LOAD := $(shell cat $(DEVICE_PATH)/modules.load.recovery)
+
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
