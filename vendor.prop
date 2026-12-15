@@ -2,6 +2,10 @@
 ro.vendor.fingerprint.type=udfps
 ro.vendor.fingerprint.sensor_location=540|1807|114
 ro.vendor.fingerprint.max_enrollments=5
+# The TEE rejects the first enroll with SEM_FINGERPRINT_ERROR_CALIBRATION
+# (vendor 1001) until the sensor has been calibrated; only this property
+# makes the HAL request the forced CBGE calibration.
+ro.vendor.fingerprint.force_calibrate=true
 # The QBT2608 sensor is woken by the framework UDFPS touch event; without
 # this the vendor service blocks in BAUTH_OP_CODE_WAIT_INTERRUPT forever.
 ro.vendor.fingerprint.request_touch_event=true
