@@ -66,4 +66,8 @@
          and can authenticate with the panel off. -->
     <bool name="config_screen_off_udfps_enabled">true</bool>
     <bool name="config_screen_off_udfps_default_on">true</bool>
+
+    <!-- Double tap to wake: the SLSI controller drives it through the AOT
+         (sponge) low-power mode, wired in powerhint.json. -->
+    <bool name="config_supportDoubleTapWake">true</bool>
 </resources>
