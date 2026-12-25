@@ -25,7 +25,7 @@ namespace_imports = [
     'vendor/samsung/sm8350-common',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
-    'vendor/qcom/opensource/display',
+    'hardware/qcom-caf/sm8350-6.12',
 ]
 
 blob_fixups: blob_fixups_user_type = {
